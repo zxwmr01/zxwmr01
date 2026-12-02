@@ -9,7 +9,6 @@
 
 ![.NET](https://img.shields.io/badge/-.NET-000000?style=flat&logo=.NET)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=JavaScript)
-![C](https://img.shields.io/badge/-C-000000?style=flat&logo=C)
 ![CSharp](https://img.shields.io/badge/-CSharp-000000?style=flat&logo=csharp)
 ![C++](https://img.shields.io/badge/-C++-000000?style=flat&logo=cplusplus)
 ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat&logo=Markdown)
